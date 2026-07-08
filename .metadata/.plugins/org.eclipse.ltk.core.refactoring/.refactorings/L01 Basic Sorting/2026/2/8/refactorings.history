@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;api_sort&apos; to &apos;Home 1/src&apos;&#x0A;- Original project: &apos;L01 Basic Sorting&apos;&#x0A;- Destination element: &apos;Home 1/src&apos;&#x0A;- Original element: &apos;L01 Basic Sorting/src/api_sort&apos;" description="Copy package" destination="=Home 1/src" element1="/src&lt;api_sort" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1771337488506" version="1.0"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;o1&apos; to &apos;p1&apos;&#x0A;- Original project: &apos;L10 Binary Search Tree&apos;&#x0A;- Original element: &apos;L10 Binary Search Tree/src/o1&apos;&#x0A;- Renamed element: &apos;L10 Binary Search Tree/src/p1&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;o1&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;o1" name="p1" qualified="false" references="true" stamp="1776357029440" textual="false" version="1.0"/>
+</session>

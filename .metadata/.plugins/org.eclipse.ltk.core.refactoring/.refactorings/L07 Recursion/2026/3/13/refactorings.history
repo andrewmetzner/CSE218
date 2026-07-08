@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename method &apos;p1.SumOfNumbers.sumNumLoop(...)&apos; to &apos;noRecursiveSumNum&apos;&#x0A;- Original project: &apos;L07 Recursion&apos;&#x0A;- Original element: &apos;p1.SumOfNumbers.sumNumLoop(...)&apos;&#x0A;- Renamed element: &apos;p1.SumOfNumbers.noRecursiveSumNum(...)&apos;&#x0A;- Update references to refactored element" delegate="false" deprecate="false" description="Rename method &apos;sumNumLoop&apos;" flags="589826" id="org.eclipse.jdt.ui.rename.method" input="/src&lt;p1{SumOfNumbers.java[SumOfNumbers~sumNumLoop~I" name="noRecursiveSumNum" references="true" stamp="1774540570135" version="1.0"/>
+</session>

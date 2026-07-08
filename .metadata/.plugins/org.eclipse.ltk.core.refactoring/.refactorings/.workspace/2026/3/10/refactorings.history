@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;L03 Generic Array-based Priority Queue&apos; to &apos;L04 Generic Array-based Priority Queue&apos;&#x0A;- Original element: &apos;L03 Generic Array-based Priority Queue&apos;&#x0A;- Renamed element: &apos;L03 Generic Array-based Priority Queue&apos;&#x0A;- Update references to refactored element" description="Rename Java project &apos;L03 Generic Array-based Priority Queue&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=L03 Generic Array-based Priority Queue" name="L04 Generic Array-based Priority Queue" references="true" stamp="1772555943248" version="1.0"/>
+</session>

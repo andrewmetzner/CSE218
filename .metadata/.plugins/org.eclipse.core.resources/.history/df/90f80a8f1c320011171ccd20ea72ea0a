@@ -1,0 +1,18 @@
+package p;
+
+import java.lang.reflect.Array;
+
+public class MergeSortArray<T extends Comparable<T>> {
+	private T[] arr;
+	private int nItems;
+	
+	public MergeSortArray(int max) {
+		arr = (T[]) new Comparable[max];
+		nItems = 0;
+	}
+	
+	public MergeSortArray(int max, Class clazz) {
+		nItems = 0;
+		arr = (T[]) Array.newInstance(clazz, max);
+	}
+}

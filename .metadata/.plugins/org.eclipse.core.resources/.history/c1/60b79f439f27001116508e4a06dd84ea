@@ -1,0 +1,12 @@
+package p1;
+
+public class IntroApp {
+	
+	public static void main(String[] args) {
+		greetings();
+	}
+
+	private static void greetings() {
+		System.out.println("Hi");
+	}
+}
